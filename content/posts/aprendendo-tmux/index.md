@@ -1,5 +1,5 @@
 ---
-date: '2026-11-25T17:50:48-03:00'
+date: '2026-12-03T08:30:48-03:00'
 draft: false
 title: 'Aprendendo tmux'
 tags:

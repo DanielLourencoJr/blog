@@ -1,13 +1,13 @@
 ---
-date: '2026-12-03T08:30:48-03:00'
+date: "2026-12-03T08:30:48-03:00"
 draft: false
-title: 'Aprendendo tmux'
 tags:
-  - tmux
-  - hyprland
-  - omarchy
-  - tecnologia
-  - bash
+    - tmux
+    - hyprland
+    - omarchy
+    - tecnologia
+    - bash
+title: Aprendendo tmux
 ---
 ---
 
@@ -15,7 +15,7 @@ tags:
 
 Pra quem não sabe eu uso Omarchy como meu sistema operacional principal desde que o instalei no dia 6 de novembro (três semanas atrás). Usar um sistema totalmente novo vem com uma curva de aprendizado que pode desencorajar muitas pessoas. Não eu. Pelo contrário, testar um novo SO me encheu de motivação para estudar muitas coisas novas como Golang (ainda vou escrever um post sobre), Vim, TUIs, CLIs, QML e muitas outras coisas. Uma delas era o multiplexer *tmux*.
 
-A primeira vez que ouvi falar de tmux foi em [um vídeo do Akita](https://youtu.be/epiyExCyb2s) onde ele ensina a configurar um Ubuntu do zero para desenvolvimento e programação. Inclusive, foi esse vídeo que me motivou a sair do Windows em primeiro lugar. Já falei isso antes no [primeiro post sobre Omarchy](https://daniellourencojr.github.io/blog/experimentando-omarchy), mas minha trajetória com SO foi: Windows 10 -> Ubuntu -> Arch Linux -> Omarchy.
+A primeira vez que ouvi falar de tmux foi em [um vídeo do Akita](https://youtu.be/epiyExCyb2s) onde ele ensina a configurar um Ubuntu do zero para desenvolvimento e programação. Inclusive, foi esse vídeo que me motivou a sair do Windows em primeiro lugar. Já falei isso antes no [primeiro post sobre Omarchy](https://daniellourencojr.github.io/blog/posts/experimentando-omarchy/), mas minha trajetória com SO foi: Windows 10 -> Ubuntu -> Arch Linux -> Omarchy.
 
 Com o Omarchy conheci o conceito de hyprland, um tiling window manager. Isso é importante porque afetou diretamente a minha adoção do tmux. Nesse ponto minha visão sobre um multiplexer era de programa que te permitia fazer splits de uma janela para visualizar e usar mais de um terminal ao mesmo tempo. *Hyprland já me dava isso, então qual seria o benefício?*
 

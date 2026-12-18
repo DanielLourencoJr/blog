@@ -10,3 +10,6 @@ Thumbs.db
 *~
 .idea/
 .vscode/
+
+# Built binaries
+/publish-substack

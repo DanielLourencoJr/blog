@@ -1,11 +1,13 @@
 ---
-title: 'Propondo o TypoHunter'
+title: Propondo o TypoHunter
 date: '2026-10-19T13:37:35-03:00'
 draft: false
 tags:
-  - tecnologia
-  - substack
-  - inteligência-artificial
+- tecnologia
+- substack
+- inteligência-artificial
+syndications:
+  substack: https://danielloureno1.substack.com/p/propondo-o-typo-hunter
 ---
 
 Há um tempo venho percebendo como erros de digitação e concordância são mais comuns do que imaginava nos meus textos. Os mais recentes receberam revisão minuciosa com auxílio de IA, mas mesmo assim era um processo trabalhoso.

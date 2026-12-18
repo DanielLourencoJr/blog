@@ -1,12 +1,14 @@
 ---
-title: 'Desenvolvimento de Software'
+title: Desenvolvimento de Software
 date: '2025-10-17T18:17:42-03:00'
 draft: false
 tags:
-  - inteligência-artificial
-  - programação
-  - carreira
-  - tecnologia
+- inteligência-artificial
+- programação
+- carreira
+- tecnologia
+syndications:
+  substack: https://danielloureno1.substack.com/p/desenvolvimento-de-software
 ---
 
 É bem comum na apresentação de um programador ou aspirante falar que gosta de resolver problemas complexos.

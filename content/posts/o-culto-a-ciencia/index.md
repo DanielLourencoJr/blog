@@ -1,12 +1,14 @@
 ---
-title: 'O culto à ciência'
+title: O culto à ciência
 date: '2025-10-25T09:17:36-03:00'
 draft: false
-description: 'A nova religião da modernidade'
+description: A nova religião da modernidade
 tags:
-  - ciência
-  - filosofia
-  - religião
+- ciência
+- filosofia
+- religião
+syndications:
+  substack: https://danielloureno1.substack.com/p/o-culto-a-ciencia
 ---
 
 A ciência é o que temos de melhor quando se trata de descrever fenômenos naturais.

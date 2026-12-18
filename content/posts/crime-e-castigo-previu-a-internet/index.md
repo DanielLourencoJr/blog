@@ -1,11 +1,13 @@
 ---
-title: 'Crime e Castigo previu a internet'
+title: Crime e Castigo previu a internet
 date: '2026-08-05T15:12:07-03:00'
 draft: false
 tags:
-  - literatura
-  - dostoiévski
-  - internet
+- literatura
+- dostoiévski
+- internet
+syndications:
+  substack: https://danielloureno1.substack.com/p/crime-e-castigo-previu-a-internet
 ---
 
 ---

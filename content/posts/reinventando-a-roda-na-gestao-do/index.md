@@ -1,12 +1,14 @@
 ---
-title: 'Reinventando a roda na Gestão do Tempo'
+title: Reinventando a roda na Gestão do Tempo
 date: '2026-01-05T18:32:02-03:00'
 draft: false
-description: 'Meu sistema para... deixa pra lá. Não importa tanto'
+description: Meu sistema para... deixa pra lá. Não importa tanto
 tags:
-  - gestão-do-tempo
-  - produtividade
-  - gamificação
+- gestão-do-tempo
+- produtividade
+- gamificação
+syndications:
+  substack: https://danielloureno1.substack.com/p/reinventando-a-roda-na-gestao-do
 ---
 
 Durante muito tempo patinei na questão de organização da minha rotina, e percebi um certo padrão na forma como gastava meu tempo.

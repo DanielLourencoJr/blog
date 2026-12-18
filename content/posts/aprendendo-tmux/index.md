@@ -1,6 +1,8 @@
 ---
 date: "2026-12-03T08:30:48-03:00"
 draft: false
+syndications:
+    substack: https://danielloureno1.substack.com/p/aprendendo-tmux
 tags:
     - tmux
     - hyprland

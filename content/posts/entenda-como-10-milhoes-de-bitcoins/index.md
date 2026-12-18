@@ -1,13 +1,15 @@
 ---
-title: 'Entenda como 10 milhões de bitcoins não têm dono'
+title: Entenda como 10 milhões de bitcoins não têm dono
 date: '2026-02-16T13:41:48-03:00'
 draft: false
-description: 'E como o SegWit causou isso'
+description: E como o SegWit causou isso
 tags:
-  - bitcoin
-  - blockchain
-  - criptografia
-  - protocolos
+- bitcoin
+- blockchain
+- criptografia
+- protocolos
+syndications:
+  substack: https://danielloureno1.substack.com/p/entenda-como-10-milhoes-de-bitcoins
 ---
 
 ### Introdução

@@ -1,7 +1,9 @@
 ---
-date: '2026-12-18T08:51:22-03:00'
+date: "2026-12-18T08:51:22-03:00"
 draft: false
-title: 'Umineko First Impressions'
+syndications:
+    substack: https://danielloureno1.substack.com/p/umineko-first-impressions
+title: Umineko First Impressions
 ---
 Today is Thursday and I woke up at 6 a.m. as usual since the habit had started this week or last week. I don't remember exactly when.
 

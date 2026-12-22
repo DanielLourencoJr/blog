@@ -3,8 +3,17 @@ date: "2026-12-18T08:51:22-03:00"
 draft: false
 syndications:
     substack: https://danielloureno1.substack.com/p/umineko-first-impressions
+tags:
+    - umineko
+    - visual-novel
+    - jogos
+    - narrativa
+    - inglês
 title: Umineko First Impressions
 ---
+
+> **Spoiler alert:** This post contains spoilers for *Umineko: When They Cry* Episode 1.
+
 Today is Thursday and I woke up at 6 a.m. as usual since the habit had started this week or last week. I don't remember exactly when.
 
 I had reserved nothing to do today as usual. I should take my books and read for once in my life. Ahem!
